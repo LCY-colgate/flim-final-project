@@ -1,0 +1,64 @@
+{
+  "parameters": {
+    "duration": 24.916666666666668,
+    "shot_duration": 2.0,
+    "absolute_start": 3.0,
+    "absolute_step": 2.0,
+    "angle_step": 15,
+    "spacing": 1.4,
+    "output_fps": 24
+  },
+  "clips": [
+    {
+      "location": "火",
+      "path": "/Users/liuchenyun/Desktop/火.mp4",
+      "usable_start_seconds": 0.0,
+      "already_time_corrected": true,
+      "capture_fps": null,
+      "scan_fps": null,
+      "end_padding": "reject"
+    },
+    {
+      "location": "走",
+      "path": "/Users/liuchenyun/Desktop/走.mp4",
+      "usable_start_seconds": 0.0,
+      "already_time_corrected": true,
+      "capture_fps": null,
+      "scan_fps": null,
+      "end_padding": "reject"
+    },
+    {
+      "location": "墨水",
+      "path": "/Users/liuchenyun/Desktop/墨水.mp4",
+      "usable_start_seconds": 0.0,
+      "already_time_corrected": true,
+      "capture_fps": null,
+      "scan_fps": null,
+      "end_padding": "reject"
+    },
+    {
+      "location": "看电影",
+      "path": "/Users/liuchenyun/Desktop/看电影.mp4",
+      "usable_start_seconds": 0.0,
+      "already_time_corrected": true,
+      "capture_fps": null,
+      "scan_fps": null,
+      "end_padding": "reject"
+    },
+    {
+      "location": "脚",
+      "path": "/Users/liuchenyun/Desktop/脚.mp4",
+      "usable_start_seconds": 0.0,
+      "already_time_corrected": true,
+      "capture_fps": null,
+      "scan_fps": null,
+      "end_padding": "reject"
+    }
+  ],
+  "confirmed_decisions": {
+    "ordered_locations": "火 → 走 → 墨水 → 看电影 → 脚",
+    "timing": "User confirmed already corrected, all usable offsets zero.",
+    "duration": "User approved 598/24 seconds for all clips, without padding.",
+    "defaults": "Other parameters follow EDITING_SPEC.md."
+  }
+}

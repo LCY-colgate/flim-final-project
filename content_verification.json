@@ -1,0 +1,1954 @@
+{
+  "status": "passed",
+  "sample_count": 243,
+  "minimum_luma_psnr_db": 46.45,
+  "mean_luma_psnr_db": 49.36901234567903,
+  "method": "First, middle, and last decoded frame of every segment compared with the exact normalized source frame. H.264 preview is lossy.",
+  "output_sha256": "04f4b2cbc108ff9ca4beb8838c9f1b6cb7d727e6d3615d092806a24f4afdc2e3",
+  "samples": [
+    {
+      "segment": 1,
+      "location": "火",
+      "output_frame": 0,
+      "source_frame": 72,
+      "psnr_y_db": 48.42,
+      "psnr_average_db": 50.09
+    },
+    {
+      "segment": 1,
+      "location": "火",
+      "output_frame": 24,
+      "source_frame": 96,
+      "psnr_y_db": 48.43,
+      "psnr_average_db": 50.07
+    },
+    {
+      "segment": 1,
+      "location": "火",
+      "output_frame": 47,
+      "source_frame": 119,
+      "psnr_y_db": 47.8,
+      "psnr_average_db": 49.47
+    },
+    {
+      "segment": 2,
+      "location": "走",
+      "output_frame": 48,
+      "source_frame": 72,
+      "psnr_y_db": 48.72,
+      "psnr_average_db": 50.16
+    },
+    {
+      "segment": 2,
+      "location": "走",
+      "output_frame": 72,
+      "source_frame": 96,
+      "psnr_y_db": 48.97,
+      "psnr_average_db": 50.43
+    },
+    {
+      "segment": 2,
+      "location": "走",
+      "output_frame": 95,
+      "source_frame": 119,
+      "psnr_y_db": 47.81,
+      "psnr_average_db": 49.27
+    },
+    {
+      "segment": 3,
+      "location": "墨水",
+      "output_frame": 96,
+      "source_frame": 72,
+      "psnr_y_db": 50.59,
+      "psnr_average_db": 51.87
+    },
+    {
+      "segment": 3,
+      "location": "墨水",
+      "output_frame": 120,
+      "source_frame": 96,
+      "psnr_y_db": 49.84,
+      "psnr_average_db": 51.09
+    },
+    {
+      "segment": 3,
+      "location": "墨水",
+      "output_frame": 143,
+      "source_frame": 119,
+      "psnr_y_db": 49.68,
+      "psnr_average_db": 50.95
+    },
+    {
+      "segment": 4,
+      "location": "看电影",
+      "output_frame": 144,
+      "source_frame": 72,
+      "psnr_y_db": 50.85,
+      "psnr_average_db": 52.27
+    },
+    {
+      "segment": 4,
+      "location": "看电影",
+      "output_frame": 168,
+      "source_frame": 96,
+      "psnr_y_db": 47.87,
+      "psnr_average_db": 49.32
+    },
+    {
+      "segment": 4,
+      "location": "看电影",
+      "output_frame": 191,
+      "source_frame": 119,
+      "psnr_y_db": 49.29,
+      "psnr_average_db": 50.75
+    },
+    {
+      "segment": 5,
+      "location": "脚",
+      "output_frame": 192,
+      "source_frame": 72,
+      "psnr_y_db": 52.06,
+      "psnr_average_db": 53.52
+    },
+    {
+      "segment": 5,
+      "location": "脚",
+      "output_frame": 216,
+      "source_frame": 96,
+      "psnr_y_db": 50.2,
+      "psnr_average_db": 51.7
+    },
+    {
+      "segment": 5,
+      "location": "脚",
+      "output_frame": 239,
+      "source_frame": 119,
+      "psnr_y_db": 49.4,
+      "psnr_average_db": 50.84
+    },
+    {
+      "segment": 6,
+      "location": "火",
+      "output_frame": 240,
+      "source_frame": 120,
+      "psnr_y_db": 48.12,
+      "psnr_average_db": 49.77
+    },
+    {
+      "segment": 6,
+      "location": "火",
+      "output_frame": 264,
+      "source_frame": 144,
+      "psnr_y_db": 47.71,
+      "psnr_average_db": 49.37
+    },
+    {
+      "segment": 6,
+      "location": "火",
+      "output_frame": 287,
+      "source_frame": 167,
+      "psnr_y_db": 48.0,
+      "psnr_average_db": 49.67
+    },
+    {
+      "segment": 7,
+      "location": "走",
+      "output_frame": 288,
+      "source_frame": 120,
+      "psnr_y_db": 46.93,
+      "psnr_average_db": 48.33
+    },
+    {
+      "segment": 7,
+      "location": "走",
+      "output_frame": 312,
+      "source_frame": 144,
+      "psnr_y_db": 49.17,
+      "psnr_average_db": 50.66
+    },
+    {
+      "segment": 7,
+      "location": "走",
+      "output_frame": 335,
+      "source_frame": 167,
+      "psnr_y_db": 49.06,
+      "psnr_average_db": 50.47
+    },
+    {
+      "segment": 8,
+      "location": "墨水",
+      "output_frame": 336,
+      "source_frame": 120,
+      "psnr_y_db": 50.82,
+      "psnr_average_db": 52.15
+    },
+    {
+      "segment": 8,
+      "location": "墨水",
+      "output_frame": 360,
+      "source_frame": 144,
+      "psnr_y_db": 50.06,
+      "psnr_average_db": 51.41
+    },
+    {
+      "segment": 8,
+      "location": "墨水",
+      "output_frame": 383,
+      "source_frame": 167,
+      "psnr_y_db": 49.48,
+      "psnr_average_db": 50.79
+    },
+    {
+      "segment": 9,
+      "location": "看电影",
+      "output_frame": 384,
+      "source_frame": 120,
+      "psnr_y_db": 48.97,
+      "psnr_average_db": 50.38
+    },
+    {
+      "segment": 9,
+      "location": "看电影",
+      "output_frame": 408,
+      "source_frame": 144,
+      "psnr_y_db": 48.9,
+      "psnr_average_db": 50.33
+    },
+    {
+      "segment": 9,
+      "location": "看电影",
+      "output_frame": 431,
+      "source_frame": 167,
+      "psnr_y_db": 47.78,
+      "psnr_average_db": 49.29
+    },
+    {
+      "segment": 10,
+      "location": "脚",
+      "output_frame": 432,
+      "source_frame": 120,
+      "psnr_y_db": 49.52,
+      "psnr_average_db": 51.02
+    },
+    {
+      "segment": 10,
+      "location": "脚",
+      "output_frame": 456,
+      "source_frame": 144,
+      "psnr_y_db": 49.78,
+      "psnr_average_db": 51.25
+    },
+    {
+      "segment": 10,
+      "location": "脚",
+      "output_frame": 479,
+      "source_frame": 167,
+      "psnr_y_db": 50.32,
+      "psnr_average_db": 51.74
+    },
+    {
+      "segment": 11,
+      "location": "火",
+      "output_frame": 480,
+      "source_frame": 168,
+      "psnr_y_db": 48.21,
+      "psnr_average_db": 49.88
+    },
+    {
+      "segment": 11,
+      "location": "火",
+      "output_frame": 504,
+      "source_frame": 192,
+      "psnr_y_db": 48.11,
+      "psnr_average_db": 49.78
+    },
+    {
+      "segment": 11,
+      "location": "火",
+      "output_frame": 527,
+      "source_frame": 215,
+      "psnr_y_db": 47.57,
+      "psnr_average_db": 49.26
+    },
+    {
+      "segment": 12,
+      "location": "走",
+      "output_frame": 528,
+      "source_frame": 168,
+      "psnr_y_db": 49.38,
+      "psnr_average_db": 50.7
+    },
+    {
+      "segment": 12,
+      "location": "走",
+      "output_frame": 552,
+      "source_frame": 192,
+      "psnr_y_db": 48.78,
+      "psnr_average_db": 50.18
+    },
+    {
+      "segment": 12,
+      "location": "走",
+      "output_frame": 575,
+      "source_frame": 215,
+      "psnr_y_db": 48.23,
+      "psnr_average_db": 49.61
+    },
+    {
+      "segment": 13,
+      "location": "墨水",
+      "output_frame": 576,
+      "source_frame": 168,
+      "psnr_y_db": 49.92,
+      "psnr_average_db": 51.22
+    },
+    {
+      "segment": 13,
+      "location": "墨水",
+      "output_frame": 600,
+      "source_frame": 192,
+      "psnr_y_db": 49.17,
+      "psnr_average_db": 50.5
+    },
+    {
+      "segment": 13,
+      "location": "墨水",
+      "output_frame": 623,
+      "source_frame": 215,
+      "psnr_y_db": 49.83,
+      "psnr_average_db": 51.13
+    },
+    {
+      "segment": 14,
+      "location": "看电影",
+      "output_frame": 624,
+      "source_frame": 168,
+      "psnr_y_db": 48.2,
+      "psnr_average_db": 49.74
+    },
+    {
+      "segment": 14,
+      "location": "看电影",
+      "output_frame": 648,
+      "source_frame": 192,
+      "psnr_y_db": 48.97,
+      "psnr_average_db": 50.42
+    },
+    {
+      "segment": 14,
+      "location": "看电影",
+      "output_frame": 671,
+      "source_frame": 215,
+      "psnr_y_db": 48.04,
+      "psnr_average_db": 49.56
+    },
+    {
+      "segment": 15,
+      "location": "脚",
+      "output_frame": 672,
+      "source_frame": 168,
+      "psnr_y_db": 49.63,
+      "psnr_average_db": 51.07
+    },
+    {
+      "segment": 15,
+      "location": "脚",
+      "output_frame": 696,
+      "source_frame": 192,
+      "psnr_y_db": 50.05,
+      "psnr_average_db": 51.5
+    },
+    {
+      "segment": 15,
+      "location": "脚",
+      "output_frame": 719,
+      "source_frame": 215,
+      "psnr_y_db": 50.06,
+      "psnr_average_db": 51.51
+    },
+    {
+      "segment": 16,
+      "location": "火",
+      "output_frame": 720,
+      "source_frame": 216,
+      "psnr_y_db": 47.67,
+      "psnr_average_db": 49.36
+    },
+    {
+      "segment": 16,
+      "location": "火",
+      "output_frame": 744,
+      "source_frame": 240,
+      "psnr_y_db": 48.1,
+      "psnr_average_db": 49.75
+    },
+    {
+      "segment": 16,
+      "location": "火",
+      "output_frame": 767,
+      "source_frame": 263,
+      "psnr_y_db": 48.32,
+      "psnr_average_db": 49.96
+    },
+    {
+      "segment": 17,
+      "location": "走",
+      "output_frame": 768,
+      "source_frame": 216,
+      "psnr_y_db": 48.97,
+      "psnr_average_db": 50.34
+    },
+    {
+      "segment": 17,
+      "location": "走",
+      "output_frame": 792,
+      "source_frame": 240,
+      "psnr_y_db": 46.92,
+      "psnr_average_db": 48.13
+    },
+    {
+      "segment": 17,
+      "location": "走",
+      "output_frame": 815,
+      "source_frame": 263,
+      "psnr_y_db": 47.86,
+      "psnr_average_db": 49.29
+    },
+    {
+      "segment": 18,
+      "location": "墨水",
+      "output_frame": 816,
+      "source_frame": 216,
+      "psnr_y_db": 51.0,
+      "psnr_average_db": 52.32
+    },
+    {
+      "segment": 18,
+      "location": "墨水",
+      "output_frame": 840,
+      "source_frame": 240,
+      "psnr_y_db": 49.19,
+      "psnr_average_db": 50.54
+    },
+    {
+      "segment": 18,
+      "location": "墨水",
+      "output_frame": 863,
+      "source_frame": 263,
+      "psnr_y_db": 49.12,
+      "psnr_average_db": 50.43
+    },
+    {
+      "segment": 19,
+      "location": "看电影",
+      "output_frame": 864,
+      "source_frame": 216,
+      "psnr_y_db": 50.57,
+      "psnr_average_db": 52.08
+    },
+    {
+      "segment": 19,
+      "location": "看电影",
+      "output_frame": 888,
+      "source_frame": 240,
+      "psnr_y_db": 46.45,
+      "psnr_average_db": 47.84
+    },
+    {
+      "segment": 19,
+      "location": "看电影",
+      "output_frame": 911,
+      "source_frame": 263,
+      "psnr_y_db": 48.62,
+      "psnr_average_db": 50.03
+    },
+    {
+      "segment": 20,
+      "location": "脚",
+      "output_frame": 912,
+      "source_frame": 216,
+      "psnr_y_db": 52.72,
+      "psnr_average_db": 54.13
+    },
+    {
+      "segment": 20,
+      "location": "脚",
+      "output_frame": 936,
+      "source_frame": 240,
+      "psnr_y_db": 49.2,
+      "psnr_average_db": 50.67
+    },
+    {
+      "segment": 20,
+      "location": "脚",
+      "output_frame": 959,
+      "source_frame": 263,
+      "psnr_y_db": 49.6,
+      "psnr_average_db": 51.1
+    },
+    {
+      "segment": 21,
+      "location": "火",
+      "output_frame": 960,
+      "source_frame": 275,
+      "psnr_y_db": 48.17,
+      "psnr_average_db": 49.84
+    },
+    {
+      "segment": 21,
+      "location": "火",
+      "output_frame": 984,
+      "source_frame": 299,
+      "psnr_y_db": 48.26,
+      "psnr_average_db": 49.92
+    },
+    {
+      "segment": 21,
+      "location": "火",
+      "output_frame": 1007,
+      "source_frame": 322,
+      "psnr_y_db": 47.45,
+      "psnr_average_db": 49.17
+    },
+    {
+      "segment": 22,
+      "location": "走",
+      "output_frame": 1008,
+      "source_frame": 275,
+      "psnr_y_db": 48.64,
+      "psnr_average_db": 50.04
+    },
+    {
+      "segment": 22,
+      "location": "走",
+      "output_frame": 1032,
+      "source_frame": 299,
+      "psnr_y_db": 48.66,
+      "psnr_average_db": 50.04
+    },
+    {
+      "segment": 22,
+      "location": "走",
+      "output_frame": 1055,
+      "source_frame": 322,
+      "psnr_y_db": 47.89,
+      "psnr_average_db": 49.28
+    },
+    {
+      "segment": 23,
+      "location": "墨水",
+      "output_frame": 1056,
+      "source_frame": 275,
+      "psnr_y_db": 51.1,
+      "psnr_average_db": 52.5
+    },
+    {
+      "segment": 23,
+      "location": "墨水",
+      "output_frame": 1080,
+      "source_frame": 299,
+      "psnr_y_db": 51.5,
+      "psnr_average_db": 52.88
+    },
+    {
+      "segment": 23,
+      "location": "墨水",
+      "output_frame": 1103,
+      "source_frame": 322,
+      "psnr_y_db": 49.87,
+      "psnr_average_db": 51.26
+    },
+    {
+      "segment": 24,
+      "location": "看电影",
+      "output_frame": 1104,
+      "source_frame": 275,
+      "psnr_y_db": 49.43,
+      "psnr_average_db": 50.91
+    },
+    {
+      "segment": 24,
+      "location": "看电影",
+      "output_frame": 1128,
+      "source_frame": 299,
+      "psnr_y_db": 49.12,
+      "psnr_average_db": 50.53
+    },
+    {
+      "segment": 24,
+      "location": "看电影",
+      "output_frame": 1151,
+      "source_frame": 322,
+      "psnr_y_db": 48.58,
+      "psnr_average_db": 50.08
+    },
+    {
+      "segment": 25,
+      "location": "脚",
+      "output_frame": 1152,
+      "source_frame": 275,
+      "psnr_y_db": 50.31,
+      "psnr_average_db": 51.81
+    },
+    {
+      "segment": 25,
+      "location": "脚",
+      "output_frame": 1176,
+      "source_frame": 299,
+      "psnr_y_db": 50.85,
+      "psnr_average_db": 52.27
+    },
+    {
+      "segment": 25,
+      "location": "脚",
+      "output_frame": 1199,
+      "source_frame": 322,
+      "psnr_y_db": 49.38,
+      "psnr_average_db": 50.81
+    },
+    {
+      "segment": 26,
+      "location": "火",
+      "output_frame": 1200,
+      "source_frame": 257,
+      "psnr_y_db": 48.81,
+      "psnr_average_db": 50.47
+    },
+    {
+      "segment": 26,
+      "location": "火",
+      "output_frame": 1224,
+      "source_frame": 281,
+      "psnr_y_db": 48.12,
+      "psnr_average_db": 49.8
+    },
+    {
+      "segment": 26,
+      "location": "火",
+      "output_frame": 1247,
+      "source_frame": 304,
+      "psnr_y_db": 47.58,
+      "psnr_average_db": 49.25
+    },
+    {
+      "segment": 27,
+      "location": "走",
+      "output_frame": 1248,
+      "source_frame": 266,
+      "psnr_y_db": 48.35,
+      "psnr_average_db": 49.79
+    },
+    {
+      "segment": 27,
+      "location": "走",
+      "output_frame": 1272,
+      "source_frame": 290,
+      "psnr_y_db": 48.15,
+      "psnr_average_db": 49.68
+    },
+    {
+      "segment": 27,
+      "location": "走",
+      "output_frame": 1295,
+      "source_frame": 313,
+      "psnr_y_db": 48.52,
+      "psnr_average_db": 50.03
+    },
+    {
+      "segment": 28,
+      "location": "墨水",
+      "output_frame": 1296,
+      "source_frame": 275,
+      "psnr_y_db": 51.09,
+      "psnr_average_db": 52.49
+    },
+    {
+      "segment": 28,
+      "location": "墨水",
+      "output_frame": 1320,
+      "source_frame": 299,
+      "psnr_y_db": 51.51,
+      "psnr_average_db": 52.89
+    },
+    {
+      "segment": 28,
+      "location": "墨水",
+      "output_frame": 1343,
+      "source_frame": 322,
+      "psnr_y_db": 49.88,
+      "psnr_average_db": 51.28
+    },
+    {
+      "segment": 29,
+      "location": "看电影",
+      "output_frame": 1344,
+      "source_frame": 284,
+      "psnr_y_db": 49.71,
+      "psnr_average_db": 51.13
+    },
+    {
+      "segment": 29,
+      "location": "看电影",
+      "output_frame": 1368,
+      "source_frame": 308,
+      "psnr_y_db": 49.43,
+      "psnr_average_db": 50.83
+    },
+    {
+      "segment": 29,
+      "location": "看电影",
+      "output_frame": 1391,
+      "source_frame": 331,
+      "psnr_y_db": 48.18,
+      "psnr_average_db": 49.68
+    },
+    {
+      "segment": 30,
+      "location": "脚",
+      "output_frame": 1392,
+      "source_frame": 293,
+      "psnr_y_db": 50.23,
+      "psnr_average_db": 51.7
+    },
+    {
+      "segment": 30,
+      "location": "脚",
+      "output_frame": 1416,
+      "source_frame": 317,
+      "psnr_y_db": 49.6,
+      "psnr_average_db": 51.02
+    },
+    {
+      "segment": 30,
+      "location": "脚",
+      "output_frame": 1439,
+      "source_frame": 340,
+      "psnr_y_db": 50.39,
+      "psnr_average_db": 51.81
+    },
+    {
+      "segment": 31,
+      "location": "火",
+      "output_frame": 1440,
+      "source_frame": 236,
+      "psnr_y_db": 48.19,
+      "psnr_average_db": 49.86
+    },
+    {
+      "segment": 31,
+      "location": "火",
+      "output_frame": 1464,
+      "source_frame": 260,
+      "psnr_y_db": 48.48,
+      "psnr_average_db": 50.14
+    },
+    {
+      "segment": 31,
+      "location": "火",
+      "output_frame": 1487,
+      "source_frame": 283,
+      "psnr_y_db": 48.41,
+      "psnr_average_db": 50.1
+    },
+    {
+      "segment": 32,
+      "location": "走",
+      "output_frame": 1488,
+      "source_frame": 256,
+      "psnr_y_db": 49.15,
+      "psnr_average_db": 50.57
+    },
+    {
+      "segment": 32,
+      "location": "走",
+      "output_frame": 1512,
+      "source_frame": 280,
+      "psnr_y_db": 48.4,
+      "psnr_average_db": 49.81
+    },
+    {
+      "segment": 32,
+      "location": "走",
+      "output_frame": 1535,
+      "source_frame": 303,
+      "psnr_y_db": 48.13,
+      "psnr_average_db": 49.64
+    },
+    {
+      "segment": 33,
+      "location": "墨水",
+      "output_frame": 1536,
+      "source_frame": 275,
+      "psnr_y_db": 51.08,
+      "psnr_average_db": 52.48
+    },
+    {
+      "segment": 33,
+      "location": "墨水",
+      "output_frame": 1560,
+      "source_frame": 299,
+      "psnr_y_db": 51.29,
+      "psnr_average_db": 52.66
+    },
+    {
+      "segment": 33,
+      "location": "墨水",
+      "output_frame": 1583,
+      "source_frame": 322,
+      "psnr_y_db": 49.89,
+      "psnr_average_db": 51.27
+    },
+    {
+      "segment": 34,
+      "location": "看电影",
+      "output_frame": 1584,
+      "source_frame": 294,
+      "psnr_y_db": 50.82,
+      "psnr_average_db": 52.22
+    },
+    {
+      "segment": 34,
+      "location": "看电影",
+      "output_frame": 1608,
+      "source_frame": 318,
+      "psnr_y_db": 49.75,
+      "psnr_average_db": 51.24
+    },
+    {
+      "segment": 34,
+      "location": "看电影",
+      "output_frame": 1631,
+      "source_frame": 341,
+      "psnr_y_db": 49.17,
+      "psnr_average_db": 50.65
+    },
+    {
+      "segment": 35,
+      "location": "脚",
+      "output_frame": 1632,
+      "source_frame": 314,
+      "psnr_y_db": 52.35,
+      "psnr_average_db": 53.72
+    },
+    {
+      "segment": 35,
+      "location": "脚",
+      "output_frame": 1656,
+      "source_frame": 338,
+      "psnr_y_db": 50.01,
+      "psnr_average_db": 51.46
+    },
+    {
+      "segment": 35,
+      "location": "脚",
+      "output_frame": 1679,
+      "source_frame": 361,
+      "psnr_y_db": 49.45,
+      "psnr_average_db": 50.88
+    },
+    {
+      "segment": 36,
+      "location": "火",
+      "output_frame": 1680,
+      "source_frame": 208,
+      "psnr_y_db": 47.53,
+      "psnr_average_db": 49.18
+    },
+    {
+      "segment": 36,
+      "location": "火",
+      "output_frame": 1704,
+      "source_frame": 232,
+      "psnr_y_db": 47.9,
+      "psnr_average_db": 49.58
+    },
+    {
+      "segment": 36,
+      "location": "火",
+      "output_frame": 1727,
+      "source_frame": 255,
+      "psnr_y_db": 48.36,
+      "psnr_average_db": 50.04
+    },
+    {
+      "segment": 37,
+      "location": "走",
+      "output_frame": 1728,
+      "source_frame": 241,
+      "psnr_y_db": 49.04,
+      "psnr_average_db": 50.42
+    },
+    {
+      "segment": 37,
+      "location": "走",
+      "output_frame": 1752,
+      "source_frame": 265,
+      "psnr_y_db": 48.31,
+      "psnr_average_db": 49.78
+    },
+    {
+      "segment": 37,
+      "location": "走",
+      "output_frame": 1775,
+      "source_frame": 288,
+      "psnr_y_db": 47.86,
+      "psnr_average_db": 49.42
+    },
+    {
+      "segment": 38,
+      "location": "墨水",
+      "output_frame": 1776,
+      "source_frame": 275,
+      "psnr_y_db": 51.09,
+      "psnr_average_db": 52.5
+    },
+    {
+      "segment": 38,
+      "location": "墨水",
+      "output_frame": 1800,
+      "source_frame": 299,
+      "psnr_y_db": 51.29,
+      "psnr_average_db": 52.66
+    },
+    {
+      "segment": 38,
+      "location": "墨水",
+      "output_frame": 1823,
+      "source_frame": 322,
+      "psnr_y_db": 49.85,
+      "psnr_average_db": 51.23
+    },
+    {
+      "segment": 39,
+      "location": "看电影",
+      "output_frame": 1824,
+      "source_frame": 309,
+      "psnr_y_db": 51.1,
+      "psnr_average_db": 52.48
+    },
+    {
+      "segment": 39,
+      "location": "看电影",
+      "output_frame": 1848,
+      "source_frame": 333,
+      "psnr_y_db": 50.11,
+      "psnr_average_db": 51.63
+    },
+    {
+      "segment": 39,
+      "location": "看电影",
+      "output_frame": 1871,
+      "source_frame": 356,
+      "psnr_y_db": 48.36,
+      "psnr_average_db": 49.85
+    },
+    {
+      "segment": 40,
+      "location": "脚",
+      "output_frame": 1872,
+      "source_frame": 342,
+      "psnr_y_db": 52.99,
+      "psnr_average_db": 54.4
+    },
+    {
+      "segment": 40,
+      "location": "脚",
+      "output_frame": 1896,
+      "source_frame": 366,
+      "psnr_y_db": 49.52,
+      "psnr_average_db": 50.97
+    },
+    {
+      "segment": 40,
+      "location": "脚",
+      "output_frame": 1919,
+      "source_frame": 389,
+      "psnr_y_db": 50.04,
+      "psnr_average_db": 51.45
+    },
+    {
+      "segment": 41,
+      "location": "火",
+      "output_frame": 1920,
+      "source_frame": 159,
+      "psnr_y_db": 47.62,
+      "psnr_average_db": 49.29
+    },
+    {
+      "segment": 41,
+      "location": "火",
+      "output_frame": 1944,
+      "source_frame": 183,
+      "psnr_y_db": 48.38,
+      "psnr_average_db": 50.05
+    },
+    {
+      "segment": 41,
+      "location": "火",
+      "output_frame": 1967,
+      "source_frame": 206,
+      "psnr_y_db": 47.53,
+      "psnr_average_db": 49.2
+    },
+    {
+      "segment": 42,
+      "location": "走",
+      "output_frame": 1968,
+      "source_frame": 217,
+      "psnr_y_db": 48.99,
+      "psnr_average_db": 50.37
+    },
+    {
+      "segment": 42,
+      "location": "走",
+      "output_frame": 1992,
+      "source_frame": 241,
+      "psnr_y_db": 48.64,
+      "psnr_average_db": 50.02
+    },
+    {
+      "segment": 42,
+      "location": "走",
+      "output_frame": 2015,
+      "source_frame": 264,
+      "psnr_y_db": 47.85,
+      "psnr_average_db": 49.3
+    },
+    {
+      "segment": 43,
+      "location": "墨水",
+      "output_frame": 2016,
+      "source_frame": 275,
+      "psnr_y_db": 51.09,
+      "psnr_average_db": 52.49
+    },
+    {
+      "segment": 43,
+      "location": "墨水",
+      "output_frame": 2040,
+      "source_frame": 299,
+      "psnr_y_db": 51.29,
+      "psnr_average_db": 52.66
+    },
+    {
+      "segment": 43,
+      "location": "墨水",
+      "output_frame": 2063,
+      "source_frame": 322,
+      "psnr_y_db": 49.88,
+      "psnr_average_db": 51.26
+    },
+    {
+      "segment": 44,
+      "location": "看电影",
+      "output_frame": 2064,
+      "source_frame": 333,
+      "psnr_y_db": 50.1,
+      "psnr_average_db": 51.63
+    },
+    {
+      "segment": 44,
+      "location": "看电影",
+      "output_frame": 2088,
+      "source_frame": 357,
+      "psnr_y_db": 48.8,
+      "psnr_average_db": 50.29
+    },
+    {
+      "segment": 44,
+      "location": "看电影",
+      "output_frame": 2111,
+      "source_frame": 380,
+      "psnr_y_db": 48.91,
+      "psnr_average_db": 50.36
+    },
+    {
+      "segment": 45,
+      "location": "脚",
+      "output_frame": 2112,
+      "source_frame": 391,
+      "psnr_y_db": 52.27,
+      "psnr_average_db": 53.68
+    },
+    {
+      "segment": 45,
+      "location": "脚",
+      "output_frame": 2136,
+      "source_frame": 415,
+      "psnr_y_db": 49.73,
+      "psnr_average_db": 51.13
+    },
+    {
+      "segment": 45,
+      "location": "脚",
+      "output_frame": 2159,
+      "source_frame": 438,
+      "psnr_y_db": 49.46,
+      "psnr_average_db": 50.89
+    },
+    {
+      "segment": 46,
+      "location": "火",
+      "output_frame": 2160,
+      "source_frame": 24,
+      "psnr_y_db": 48.35,
+      "psnr_average_db": 50.04
+    },
+    {
+      "segment": 46,
+      "location": "火",
+      "output_frame": 2184,
+      "source_frame": 48,
+      "psnr_y_db": 47.68,
+      "psnr_average_db": 49.36
+    },
+    {
+      "segment": 46,
+      "location": "火",
+      "output_frame": 2207,
+      "source_frame": 71,
+      "psnr_y_db": 47.86,
+      "psnr_average_db": 49.53
+    },
+    {
+      "segment": 47,
+      "location": "走",
+      "output_frame": 2208,
+      "source_frame": 150,
+      "psnr_y_db": 46.75,
+      "psnr_average_db": 48.1
+    },
+    {
+      "segment": 47,
+      "location": "走",
+      "output_frame": 2232,
+      "source_frame": 174,
+      "psnr_y_db": 48.88,
+      "psnr_average_db": 50.26
+    },
+    {
+      "segment": 47,
+      "location": "走",
+      "output_frame": 2255,
+      "source_frame": 197,
+      "psnr_y_db": 48.14,
+      "psnr_average_db": 49.5
+    },
+    {
+      "segment": 48,
+      "location": "墨水",
+      "output_frame": 2256,
+      "source_frame": 275,
+      "psnr_y_db": 51.09,
+      "psnr_average_db": 52.49
+    },
+    {
+      "segment": 48,
+      "location": "墨水",
+      "output_frame": 2280,
+      "source_frame": 299,
+      "psnr_y_db": 51.29,
+      "psnr_average_db": 52.66
+    },
+    {
+      "segment": 48,
+      "location": "墨水",
+      "output_frame": 2303,
+      "source_frame": 322,
+      "psnr_y_db": 49.81,
+      "psnr_average_db": 51.2
+    },
+    {
+      "segment": 49,
+      "location": "看电影",
+      "output_frame": 2304,
+      "source_frame": 400,
+      "psnr_y_db": 50.17,
+      "psnr_average_db": 51.66
+    },
+    {
+      "segment": 49,
+      "location": "看电影",
+      "output_frame": 2328,
+      "source_frame": 424,
+      "psnr_y_db": 50.54,
+      "psnr_average_db": 51.98
+    },
+    {
+      "segment": 49,
+      "location": "看电影",
+      "output_frame": 2351,
+      "source_frame": 447,
+      "psnr_y_db": 48.6,
+      "psnr_average_db": 50.09
+    },
+    {
+      "segment": 50,
+      "location": "脚",
+      "output_frame": 2352,
+      "source_frame": 526,
+      "psnr_y_db": 52.49,
+      "psnr_average_db": 53.91
+    },
+    {
+      "segment": 50,
+      "location": "脚",
+      "output_frame": 2376,
+      "source_frame": 550,
+      "psnr_y_db": 50.44,
+      "psnr_average_db": 51.86
+    },
+    {
+      "segment": 50,
+      "location": "脚",
+      "output_frame": 2399,
+      "source_frame": 573,
+      "psnr_y_db": 49.8,
+      "psnr_average_db": 51.23
+    },
+    {
+      "segment": 51,
+      "location": "墨水",
+      "output_frame": 2400,
+      "source_frame": 0,
+      "psnr_y_db": 53.3,
+      "psnr_average_db": 54.73
+    },
+    {
+      "segment": 51,
+      "location": "墨水",
+      "output_frame": 2699,
+      "source_frame": 299,
+      "psnr_y_db": 51.01,
+      "psnr_average_db": 52.38
+    },
+    {
+      "segment": 51,
+      "location": "墨水",
+      "output_frame": 2997,
+      "source_frame": 597,
+      "psnr_y_db": 48.31,
+      "psnr_average_db": 49.48
+    },
+    {
+      "segment": 52,
+      "location": "火",
+      "output_frame": 2998,
+      "source_frame": 526,
+      "psnr_y_db": 50.53,
+      "psnr_average_db": 52.18
+    },
+    {
+      "segment": 52,
+      "location": "火",
+      "output_frame": 3022,
+      "source_frame": 550,
+      "psnr_y_db": 49.22,
+      "psnr_average_db": 50.88
+    },
+    {
+      "segment": 52,
+      "location": "火",
+      "output_frame": 3045,
+      "source_frame": 573,
+      "psnr_y_db": 48.63,
+      "psnr_average_db": 50.35
+    },
+    {
+      "segment": 53,
+      "location": "走",
+      "output_frame": 3046,
+      "source_frame": 400,
+      "psnr_y_db": 49.61,
+      "psnr_average_db": 50.93
+    },
+    {
+      "segment": 53,
+      "location": "走",
+      "output_frame": 3070,
+      "source_frame": 424,
+      "psnr_y_db": 48.58,
+      "psnr_average_db": 49.93
+    },
+    {
+      "segment": 53,
+      "location": "走",
+      "output_frame": 3093,
+      "source_frame": 447,
+      "psnr_y_db": 48.12,
+      "psnr_average_db": 49.47
+    },
+    {
+      "segment": 54,
+      "location": "墨水",
+      "output_frame": 3094,
+      "source_frame": 275,
+      "psnr_y_db": 51.1,
+      "psnr_average_db": 52.5
+    },
+    {
+      "segment": 54,
+      "location": "墨水",
+      "output_frame": 3118,
+      "source_frame": 299,
+      "psnr_y_db": 51.29,
+      "psnr_average_db": 52.66
+    },
+    {
+      "segment": 54,
+      "location": "墨水",
+      "output_frame": 3141,
+      "source_frame": 322,
+      "psnr_y_db": 49.86,
+      "psnr_average_db": 51.24
+    },
+    {
+      "segment": 55,
+      "location": "看电影",
+      "output_frame": 3142,
+      "source_frame": 150,
+      "psnr_y_db": 51.64,
+      "psnr_average_db": 52.97
+    },
+    {
+      "segment": 55,
+      "location": "看电影",
+      "output_frame": 3166,
+      "source_frame": 174,
+      "psnr_y_db": 48.68,
+      "psnr_average_db": 50.19
+    },
+    {
+      "segment": 55,
+      "location": "看电影",
+      "output_frame": 3189,
+      "source_frame": 197,
+      "psnr_y_db": 48.2,
+      "psnr_average_db": 49.63
+    },
+    {
+      "segment": 56,
+      "location": "脚",
+      "output_frame": 3190,
+      "source_frame": 24,
+      "psnr_y_db": 52.27,
+      "psnr_average_db": 53.76
+    },
+    {
+      "segment": 56,
+      "location": "脚",
+      "output_frame": 3214,
+      "source_frame": 48,
+      "psnr_y_db": 49.68,
+      "psnr_average_db": 51.21
+    },
+    {
+      "segment": 56,
+      "location": "脚",
+      "output_frame": 3237,
+      "source_frame": 71,
+      "psnr_y_db": 49.67,
+      "psnr_average_db": 51.16
+    },
+    {
+      "segment": 57,
+      "location": "火",
+      "output_frame": 3238,
+      "source_frame": 391,
+      "psnr_y_db": 47.54,
+      "psnr_average_db": 49.26
+    },
+    {
+      "segment": 57,
+      "location": "火",
+      "output_frame": 3262,
+      "source_frame": 415,
+      "psnr_y_db": 48.41,
+      "psnr_average_db": 50.1
+    },
+    {
+      "segment": 57,
+      "location": "火",
+      "output_frame": 3285,
+      "source_frame": 438,
+      "psnr_y_db": 47.34,
+      "psnr_average_db": 49.02
+    },
+    {
+      "segment": 58,
+      "location": "走",
+      "output_frame": 3286,
+      "source_frame": 333,
+      "psnr_y_db": 48.58,
+      "psnr_average_db": 50.04
+    },
+    {
+      "segment": 58,
+      "location": "走",
+      "output_frame": 3310,
+      "source_frame": 357,
+      "psnr_y_db": 48.21,
+      "psnr_average_db": 49.69
+    },
+    {
+      "segment": 58,
+      "location": "走",
+      "output_frame": 3333,
+      "source_frame": 380,
+      "psnr_y_db": 48.22,
+      "psnr_average_db": 49.62
+    },
+    {
+      "segment": 59,
+      "location": "墨水",
+      "output_frame": 3334,
+      "source_frame": 275,
+      "psnr_y_db": 51.09,
+      "psnr_average_db": 52.49
+    },
+    {
+      "segment": 59,
+      "location": "墨水",
+      "output_frame": 3358,
+      "source_frame": 299,
+      "psnr_y_db": 51.5,
+      "psnr_average_db": 52.89
+    },
+    {
+      "segment": 59,
+      "location": "墨水",
+      "output_frame": 3381,
+      "source_frame": 322,
+      "psnr_y_db": 49.91,
+      "psnr_average_db": 51.3
+    },
+    {
+      "segment": 60,
+      "location": "看电影",
+      "output_frame": 3382,
+      "source_frame": 217,
+      "psnr_y_db": 48.32,
+      "psnr_average_db": 49.82
+    },
+    {
+      "segment": 60,
+      "location": "看电影",
+      "output_frame": 3406,
+      "source_frame": 241,
+      "psnr_y_db": 48.79,
+      "psnr_average_db": 50.25
+    },
+    {
+      "segment": 60,
+      "location": "看电影",
+      "output_frame": 3429,
+      "source_frame": 264,
+      "psnr_y_db": 48.56,
+      "psnr_average_db": 49.98
+    },
+    {
+      "segment": 61,
+      "location": "脚",
+      "output_frame": 3430,
+      "source_frame": 159,
+      "psnr_y_db": 53.21,
+      "psnr_average_db": 54.59
+    },
+    {
+      "segment": 61,
+      "location": "脚",
+      "output_frame": 3454,
+      "source_frame": 183,
+      "psnr_y_db": 48.19,
+      "psnr_average_db": 49.57
+    },
+    {
+      "segment": 61,
+      "location": "脚",
+      "output_frame": 3477,
+      "source_frame": 206,
+      "psnr_y_db": 49.94,
+      "psnr_average_db": 51.35
+    },
+    {
+      "segment": 62,
+      "location": "火",
+      "output_frame": 3478,
+      "source_frame": 342,
+      "psnr_y_db": 48.42,
+      "psnr_average_db": 50.08
+    },
+    {
+      "segment": 62,
+      "location": "火",
+      "output_frame": 3502,
+      "source_frame": 366,
+      "psnr_y_db": 48.21,
+      "psnr_average_db": 49.89
+    },
+    {
+      "segment": 62,
+      "location": "火",
+      "output_frame": 3525,
+      "source_frame": 389,
+      "psnr_y_db": 47.45,
+      "psnr_average_db": 49.16
+    },
+    {
+      "segment": 63,
+      "location": "走",
+      "output_frame": 3526,
+      "source_frame": 309,
+      "psnr_y_db": 49.07,
+      "psnr_average_db": 50.52
+    },
+    {
+      "segment": 63,
+      "location": "走",
+      "output_frame": 3550,
+      "source_frame": 333,
+      "psnr_y_db": 48.35,
+      "psnr_average_db": 49.81
+    },
+    {
+      "segment": 63,
+      "location": "走",
+      "output_frame": 3573,
+      "source_frame": 356,
+      "psnr_y_db": 47.69,
+      "psnr_average_db": 49.16
+    },
+    {
+      "segment": 64,
+      "location": "墨水",
+      "output_frame": 3574,
+      "source_frame": 275,
+      "psnr_y_db": 51.1,
+      "psnr_average_db": 52.5
+    },
+    {
+      "segment": 64,
+      "location": "墨水",
+      "output_frame": 3598,
+      "source_frame": 299,
+      "psnr_y_db": 51.5,
+      "psnr_average_db": 52.89
+    },
+    {
+      "segment": 64,
+      "location": "墨水",
+      "output_frame": 3621,
+      "source_frame": 322,
+      "psnr_y_db": 49.88,
+      "psnr_average_db": 51.28
+    },
+    {
+      "segment": 65,
+      "location": "看电影",
+      "output_frame": 3622,
+      "source_frame": 241,
+      "psnr_y_db": 49.02,
+      "psnr_average_db": 50.5
+    },
+    {
+      "segment": 65,
+      "location": "看电影",
+      "output_frame": 3646,
+      "source_frame": 265,
+      "psnr_y_db": 49.06,
+      "psnr_average_db": 50.51
+    },
+    {
+      "segment": 65,
+      "location": "看电影",
+      "output_frame": 3669,
+      "source_frame": 288,
+      "psnr_y_db": 49.05,
+      "psnr_average_db": 50.48
+    },
+    {
+      "segment": 66,
+      "location": "脚",
+      "output_frame": 3670,
+      "source_frame": 208,
+      "psnr_y_db": 51.1,
+      "psnr_average_db": 52.52
+    },
+    {
+      "segment": 66,
+      "location": "脚",
+      "output_frame": 3694,
+      "source_frame": 232,
+      "psnr_y_db": 53.3,
+      "psnr_average_db": 54.69
+    },
+    {
+      "segment": 66,
+      "location": "脚",
+      "output_frame": 3717,
+      "source_frame": 255,
+      "psnr_y_db": 50.17,
+      "psnr_average_db": 51.6
+    },
+    {
+      "segment": 67,
+      "location": "火",
+      "output_frame": 3718,
+      "source_frame": 314,
+      "psnr_y_db": 48.05,
+      "psnr_average_db": 49.76
+    },
+    {
+      "segment": 67,
+      "location": "火",
+      "output_frame": 3742,
+      "source_frame": 338,
+      "psnr_y_db": 48.07,
+      "psnr_average_db": 49.73
+    },
+    {
+      "segment": 67,
+      "location": "火",
+      "output_frame": 3765,
+      "source_frame": 361,
+      "psnr_y_db": 48.28,
+      "psnr_average_db": 49.94
+    },
+    {
+      "segment": 68,
+      "location": "走",
+      "output_frame": 3766,
+      "source_frame": 294,
+      "psnr_y_db": 48.88,
+      "psnr_average_db": 50.35
+    },
+    {
+      "segment": 68,
+      "location": "走",
+      "output_frame": 3790,
+      "source_frame": 318,
+      "psnr_y_db": 49.62,
+      "psnr_average_db": 51.01
+    },
+    {
+      "segment": 68,
+      "location": "走",
+      "output_frame": 3813,
+      "source_frame": 341,
+      "psnr_y_db": 48.36,
+      "psnr_average_db": 49.82
+    },
+    {
+      "segment": 69,
+      "location": "墨水",
+      "output_frame": 3814,
+      "source_frame": 275,
+      "psnr_y_db": 51.1,
+      "psnr_average_db": 52.5
+    },
+    {
+      "segment": 69,
+      "location": "墨水",
+      "output_frame": 3838,
+      "source_frame": 299,
+      "psnr_y_db": 51.23,
+      "psnr_average_db": 52.63
+    },
+    {
+      "segment": 69,
+      "location": "墨水",
+      "output_frame": 3861,
+      "source_frame": 322,
+      "psnr_y_db": 49.82,
+      "psnr_average_db": 51.19
+    },
+    {
+      "segment": 70,
+      "location": "看电影",
+      "output_frame": 3862,
+      "source_frame": 256,
+      "psnr_y_db": 51.08,
+      "psnr_average_db": 52.58
+    },
+    {
+      "segment": 70,
+      "location": "看电影",
+      "output_frame": 3886,
+      "source_frame": 280,
+      "psnr_y_db": 49.47,
+      "psnr_average_db": 50.92
+    },
+    {
+      "segment": 70,
+      "location": "看电影",
+      "output_frame": 3909,
+      "source_frame": 303,
+      "psnr_y_db": 48.27,
+      "psnr_average_db": 49.69
+    },
+    {
+      "segment": 71,
+      "location": "脚",
+      "output_frame": 3910,
+      "source_frame": 236,
+      "psnr_y_db": 49.69,
+      "psnr_average_db": 51.14
+    },
+    {
+      "segment": 71,
+      "location": "脚",
+      "output_frame": 3934,
+      "source_frame": 260,
+      "psnr_y_db": 49.95,
+      "psnr_average_db": 51.38
+    },
+    {
+      "segment": 71,
+      "location": "脚",
+      "output_frame": 3957,
+      "source_frame": 283,
+      "psnr_y_db": 49.1,
+      "psnr_average_db": 50.54
+    },
+    {
+      "segment": 72,
+      "location": "火",
+      "output_frame": 3958,
+      "source_frame": 293,
+      "psnr_y_db": 48.07,
+      "psnr_average_db": 49.73
+    },
+    {
+      "segment": 72,
+      "location": "火",
+      "output_frame": 3982,
+      "source_frame": 317,
+      "psnr_y_db": 47.85,
+      "psnr_average_db": 49.57
+    },
+    {
+      "segment": 72,
+      "location": "火",
+      "output_frame": 4005,
+      "source_frame": 340,
+      "psnr_y_db": 47.93,
+      "psnr_average_db": 49.6
+    },
+    {
+      "segment": 73,
+      "location": "走",
+      "output_frame": 4006,
+      "source_frame": 284,
+      "psnr_y_db": 48.58,
+      "psnr_average_db": 50.09
+    },
+    {
+      "segment": 73,
+      "location": "走",
+      "output_frame": 4030,
+      "source_frame": 308,
+      "psnr_y_db": 49.29,
+      "psnr_average_db": 50.74
+    },
+    {
+      "segment": 73,
+      "location": "走",
+      "output_frame": 4053,
+      "source_frame": 331,
+      "psnr_y_db": 48.39,
+      "psnr_average_db": 49.86
+    },
+    {
+      "segment": 74,
+      "location": "墨水",
+      "output_frame": 4054,
+      "source_frame": 275,
+      "psnr_y_db": 51.1,
+      "psnr_average_db": 52.5
+    },
+    {
+      "segment": 74,
+      "location": "墨水",
+      "output_frame": 4078,
+      "source_frame": 299,
+      "psnr_y_db": 51.52,
+      "psnr_average_db": 52.9
+    },
+    {
+      "segment": 74,
+      "location": "墨水",
+      "output_frame": 4101,
+      "source_frame": 322,
+      "psnr_y_db": 49.86,
+      "psnr_average_db": 51.25
+    },
+    {
+      "segment": 75,
+      "location": "看电影",
+      "output_frame": 4102,
+      "source_frame": 266,
+      "psnr_y_db": 49.15,
+      "psnr_average_db": 50.6
+    },
+    {
+      "segment": 75,
+      "location": "看电影",
+      "output_frame": 4126,
+      "source_frame": 290,
+      "psnr_y_db": 48.83,
+      "psnr_average_db": 50.23
+    },
+    {
+      "segment": 75,
+      "location": "看电影",
+      "output_frame": 4149,
+      "source_frame": 313,
+      "psnr_y_db": 48.22,
+      "psnr_average_db": 49.63
+    },
+    {
+      "segment": 76,
+      "location": "脚",
+      "output_frame": 4150,
+      "source_frame": 257,
+      "psnr_y_db": 50.33,
+      "psnr_average_db": 51.79
+    },
+    {
+      "segment": 76,
+      "location": "脚",
+      "output_frame": 4174,
+      "source_frame": 281,
+      "psnr_y_db": 50.19,
+      "psnr_average_db": 51.66
+    },
+    {
+      "segment": 76,
+      "location": "脚",
+      "output_frame": 4197,
+      "source_frame": 304,
+      "psnr_y_db": 50.86,
+      "psnr_average_db": 52.31
+    },
+    {
+      "segment": 77,
+      "location": "火",
+      "output_frame": 4198,
+      "source_frame": 275,
+      "psnr_y_db": 48.2,
+      "psnr_average_db": 49.87
+    },
+    {
+      "segment": 77,
+      "location": "火",
+      "output_frame": 4222,
+      "source_frame": 299,
+      "psnr_y_db": 48.26,
+      "psnr_average_db": 49.92
+    },
+    {
+      "segment": 77,
+      "location": "火",
+      "output_frame": 4245,
+      "source_frame": 322,
+      "psnr_y_db": 47.45,
+      "psnr_average_db": 49.17
+    },
+    {
+      "segment": 78,
+      "location": "走",
+      "output_frame": 4246,
+      "source_frame": 275,
+      "psnr_y_db": 48.63,
+      "psnr_average_db": 50.03
+    },
+    {
+      "segment": 78,
+      "location": "走",
+      "output_frame": 4270,
+      "source_frame": 299,
+      "psnr_y_db": 48.69,
+      "psnr_average_db": 50.06
+    },
+    {
+      "segment": 78,
+      "location": "走",
+      "output_frame": 4293,
+      "source_frame": 322,
+      "psnr_y_db": 47.88,
+      "psnr_average_db": 49.27
+    },
+    {
+      "segment": 79,
+      "location": "墨水",
+      "output_frame": 4294,
+      "source_frame": 275,
+      "psnr_y_db": 51.09,
+      "psnr_average_db": 52.49
+    },
+    {
+      "segment": 79,
+      "location": "墨水",
+      "output_frame": 4318,
+      "source_frame": 299,
+      "psnr_y_db": 51.52,
+      "psnr_average_db": 52.9
+    },
+    {
+      "segment": 79,
+      "location": "墨水",
+      "output_frame": 4341,
+      "source_frame": 322,
+      "psnr_y_db": 49.85,
+      "psnr_average_db": 51.25
+    },
+    {
+      "segment": 80,
+      "location": "看电影",
+      "output_frame": 4342,
+      "source_frame": 275,
+      "psnr_y_db": 49.43,
+      "psnr_average_db": 50.9
+    },
+    {
+      "segment": 80,
+      "location": "看电影",
+      "output_frame": 4366,
+      "source_frame": 299,
+      "psnr_y_db": 49.26,
+      "psnr_average_db": 50.65
+    },
+    {
+      "segment": 80,
+      "location": "看电影",
+      "output_frame": 4389,
+      "source_frame": 322,
+      "psnr_y_db": 48.6,
+      "psnr_average_db": 50.1
+    },
+    {
+      "segment": 81,
+      "location": "脚",
+      "output_frame": 4390,
+      "source_frame": 275,
+      "psnr_y_db": 53.14,
+      "psnr_average_db": 54.61
+    },
+    {
+      "segment": 81,
+      "location": "脚",
+      "output_frame": 4414,
+      "source_frame": 299,
+      "psnr_y_db": 51.28,
+      "psnr_average_db": 52.7
+    },
+    {
+      "segment": 81,
+      "location": "脚",
+      "output_frame": 4437,
+      "source_frame": 322,
+      "psnr_y_db": 49.25,
+      "psnr_average_db": 50.68
+    }
+  ]
+}
